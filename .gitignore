@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+~$*.xlsx
+
+# Cached SEC company-facts JSON (~29 MB); run_pipeline.py re-downloads when missing
+data/raw/*.json
